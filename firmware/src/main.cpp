@@ -563,8 +563,8 @@ void receiveDataFromESP() {
 #include <ir_Daikin.h>  // Change this based on your AC brand
 
 // WiFi credentials
-const char* ssid = "Anshul_2";
-const char* password = "mudit@00012";
+const char* ssid = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // Server URL (replace with your computer's IP address)
 const char* serverUrl = "http://192.168.29.64:5001/api/data";
